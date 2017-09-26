@@ -1,1 +1,1 @@
-Welcome to the xed wiki!
+Documentation: https://intelxed.github.io/
