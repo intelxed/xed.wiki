@@ -10,7 +10,7 @@ A small side effect of generating testing for all instructions is that we can al
 
 2) This runs the generated test program for 64b addressing, and dumps a C source file containing assembly-like emits compatable with inline assembly for the Intel compiler. (See below for GNU ASM and gcc). This file a.c contains examples of emitting every allowed form of every x86 instruction.
 
-`% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --emit  --main >! a.c`
+`% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --emit  --main > a.c`
 
 3) Now we can compile that test using the Intel compiler. -fasm-blocks is required.
 
@@ -18,7 +18,7 @@ A small side effect of generating testing for all instructions is that we can al
 
 4) Finally, we can take the output of the compiler, a.out, and run that through XED and filter out instances of instructions that are not valid for the specfified chip, in this case SKYLAKE was used as an example. 
 
-`% obj/wkit/bin/xed -i a.out -chip-check SYKLAKE >! z`
+`% obj/wkit/bin/xed -i a.out -chip-check SYKLAKE > z`
 
 5) This next command would show which instructions in the binary are invalid for the specified chip.
 
@@ -29,7 +29,7 @@ A small side effect of generating testing for all instructions is that we can al
 
 3') To generate tests that can be compiled by GCC instead of ICC, we change steps 3 and 4 above for the generation of the file a.c above as follows, using the --gnuasm knob:
 
-`% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --main --gnuasm >! a.c`
+`% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --main --gnuasm > a.c`
 
 4') And then instead of using the Intel compiler, we can use gcc:
 
