@@ -3,4 +3,4 @@ Main XED documentation: https://intelxed.github.io/
 
 ***
 
-[[The fast encoder enc2]]
+[[Fast encoder|https://github.com/intelxed/xed/wiki/The-fast-encoder---enc2]]
