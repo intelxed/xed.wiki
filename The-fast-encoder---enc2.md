@@ -16,7 +16,7 @@ A small side effect of generating testing for all instructions is that we can al
 
 `% your-installed-path-to-icc/bin/icc -fasm-blocks a.c `
 
-4) Finally, we can take the output of the compiler, a.out, and run that through XED and filter out instances of instructions that are not valid for the specfified chip, in this case SKYLAKE was used as an example. 
+4) Finally, we can take the output of the compiler, a.out, and run that through XED and filter out instances of instructions that are not valid for the specified chip. In this case SKYLAKE was used as an example. 
 
 `% obj/wkit/bin/xed -i a.out -chip-check SYKLAKE > z`
 
