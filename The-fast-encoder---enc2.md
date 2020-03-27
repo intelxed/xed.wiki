@@ -4,7 +4,7 @@ The fast encoder (enc2) generates one small function per instruction form. The X
 
 A small side effect of generating testing for all instructions is that we can also dump those tests in different raw source forms for other uses. In this example, we will dump the all-instructions test in two different forms for compilation with the Intel compiler(icc) or GNU gcc.
 
-0) (LINUX) Since the files we are working with in the later steps can be large, make sure you have an unlimited stack size. Using a csh-like shell use `limit stacksize unlimited` and for a bash-like shell use `ulimit -s`.
+0) (LINUX) Since the files we are working with in the later steps can be large, make sure you have an unlimited stack size. When using a csh-like shell use `limit stacksize unlimited` and for a bash-like shell use `ulimit -s`.
 
 1) First we build XED with the enc2 encoder and generate tests for each function generated:
 
