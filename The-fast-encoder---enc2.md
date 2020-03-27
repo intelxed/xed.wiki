@@ -29,7 +29,8 @@ A small side effect of generating testing for all instructions is that we can al
 
 ***
 
-2'. To generate tests that can be compiled by GCC instead of ICC, we change steps 3 and 4 above for the generation of the file a.c above as follows, using the --gnuasm knob:
+To generate tests that can be compiled by GCC instead of ICC, we change steps 2 and 3 above: 
+2'. Generate the file containing the tests a.c, using the --gnuasm knob (instead of --emit):
 
 `% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --main --gnuasm > a.c`
 
