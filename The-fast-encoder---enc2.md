@@ -8,23 +8,23 @@ A small side effect of generating testing for all instructions is that we can al
 
 1) First we build XED with the enc2 encoder and generate tests for each function generated:
 
-`% ./mfile.py examples --enc2-test -j 30`
+    `% ./mfile.py examples --enc2-test -j 30`
 
 2) This runs the generated test program for 64b addressing, and dumps a C source file containing assembly-like emits compatable with inline assembly for the Intel compiler. (See below for GNU ASM and gcc). This file a.c contains examples of emitting every allowed form of every x86 instruction.
 
-`% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --emit  --main > a.c`
+    `% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --emit  --main > a.c`
 
 3) Now we can compile that test using the Intel compiler. -fasm-blocks is required.
 
-`% your-installed-path-to-icc/bin/icc -fasm-blocks a.c `
+    `% your-installed-path-to-icc/bin/icc -fasm-blocks a.c `
 
 4) Finally, we can take the output of the compiler, a.out, and run that through XED and filter out instances of instructions that are not valid for the specified chip. In this case GOLDMONT was used as an example. 
 
-`% obj/wkit/bin/xed -i a.out -chip-check GOLDMONT > z`
+    `% obj/wkit/bin/xed -i a.out -chip-check GOLDMONT > z`
 
 5) This next command would show which instructions in the binary are invalid for the specified chip.
 
-`% grep -B1 INVALID z`
+    `% grep -B1 INVALID z`
 
 
 ***
@@ -33,8 +33,8 @@ To generate tests that can be compiled by GCC instead of ICC, we change steps 2 
 
 2'. Generate the file containing the tests a.c, using the --gnuasm knob (instead of --emit):
 
-`% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --main --gnuasm > a.c`
+    `% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --main --gnuasm > a.c`
 
 3'. And then instead of using the Intel compiler, we can use gcc:
 
-`% gcc a.c`
+    `% gcc a.c`
