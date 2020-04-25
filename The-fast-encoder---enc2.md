@@ -33,8 +33,8 @@ To generate tests that can be compiled by GCC or CLANG instead of ICC, we change
 
 2'. Generate the file containing the tests a.c, using the --gnuasm knob (instead of --emit):
 
-    `% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --main --gnuasm > a.c`
+    % obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --main --gnuasm > a.c
 
 3'. And then instead of using the Intel compiler, we can use gcc (or clang):
 
-    `% gcc a.c`
+    % gcc a.c
