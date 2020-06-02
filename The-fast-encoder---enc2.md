@@ -10,7 +10,7 @@ A small side effect of generating testing for all instructions is that we can al
 
     `% ./mfile.py examples --enc2-test -j 30`
 
-2) This runs the generated test program for 64b addressing, and dumps a C source file containing assembly-like emits compatable with inline assembly for the Intel compiler. (See below for GNU ASM and gcc). This file a.c contains examples of emitting every allowed form of every x86 instruction.
+2) This runs the generated test program for 64b addressing, and dumps a C source file containing assembly-like emits compatable with inline assembly for the Intel compiler. (See below for GNU ASM and gcc). This file a.c contains an example of emitting every allowed form of every x86 instruction.
 
     `% obj/enc2-m64-a64/enc2tester-enc2-m64-a64 --emit  --main > a.c`
 
