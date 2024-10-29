@@ -2,7 +2,6 @@ This page highlights community-driven projects that extend or enhance Intel&reg;
 
 These projects are independently maintained and are not affiliated with Intel, but they may offer valuable additional functionality for those working with the XED library.
 
----
 
 ## Related Projects
 
@@ -11,7 +10,7 @@ Below is a list of selected community projects that expand the capabilities of I
 ### [Project TBD](https://github.com/intelxed/xed)
 &nbsp;&nbsp;&nbsp;&nbsp;**Description**: Information on related projects will be provided here as contributions are made.
 
----
+
 
 ## Contributing to This Page
 
